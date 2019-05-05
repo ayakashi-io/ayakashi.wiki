@@ -1,0 +1,1 @@
+Documentation can be found at [https://ayakashi.io/docs/getting_started](https://ayakashi.io/docs/getting_started)
